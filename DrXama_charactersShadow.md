@@ -3,3 +3,5 @@
 # Comandos
 1. Comentario dos eventos: 
    * shadow_off - Desliga a sombra do evento
+# Sombra
+**O sistema utiliza o arquivo: img/system/Shadow1.png**
