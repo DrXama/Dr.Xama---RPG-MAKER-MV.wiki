@@ -1,1 +1,1 @@
-[DrXama_updateManager.js](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/blob/master/DrXama_updateManager.js)
+# Autor: Dr.Xamã
