@@ -1,0 +1,1 @@
+Suporte aos plugins!!!
