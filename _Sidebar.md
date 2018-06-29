@@ -1,1 +1,1 @@
-teste
+* [DrXama_charactersNames](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_charactersNames)
