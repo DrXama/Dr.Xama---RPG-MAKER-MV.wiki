@@ -1,4 +1,4 @@
-# Essa é a lista de tarefas de desenvolvimento do plugin
+# Essa é a lista atual de tarefas de desenvolvimento do plugin
 - O segundo jogador vai poder ativar eventos
 - O segundo jogador vai ficar preso a um limite de tela, igual o GTA SAN Andreas(Modo Multiplayer Local)
 - Antes de uma transferência de mapa é perguntado ao segundo ou primeiro jogador se ele aceita essa transferência
