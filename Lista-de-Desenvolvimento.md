@@ -13,4 +13,4 @@
 - [ ] Durante a batalha as magias podem ser unidas para formar uma magia em especial
 - [ ] Durante a batalha todos os jogadores tem que aceitar fugir para que o modo fuga funcione
 - [ ] Todos os jogadores tem que aceitar o inicio de uma batalha
-- [ ] Inventario do grupo é compartilhado entre os jogadores
+- [x] Inventario do grupo é compartilhado entre os jogadores
