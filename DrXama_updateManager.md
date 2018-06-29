@@ -1,5 +1,7 @@
 # TUTORIAL
-[embed]https://youtu.be/cifH7ewQ_So[/embed]
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=cifH7ewQ_So
+" target="_blank"><img src="http://img.youtube.com/vi/cifH7ewQ_So/2.jpg" 
+alt="IMAGE ALT TEXT HERE" width="816" height="624" border="10" /></a>
 
 # Introdução
 **Tenha um gerenciamento de atualizações eficiente, agora você pode atualizar seu jogo quando quiser.**
