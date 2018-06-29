@@ -1,6 +1,6 @@
-1. [DrXama_charactersNames](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_charactersNames)
-2. [DrXama_charactersShadow](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_charactersShadow)
-3. [DrXama_craftSystem](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_craftSystem)
-4. [DrXama_updateManager](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_updateManager)
-5. [DrXama_multiplayerLocal](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_multiplayerLocal)
- - teste
+* [DrXama_charactersNames](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_charactersNames)
+* [DrXama_charactersShadow](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_charactersShadow)
+* [DrXama_craftSystem](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_craftSystem)
+* [DrXama_updateManager](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_updateManager)
+* [DrXama_multiplayerLocal](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_multiplayerLocal)
+   * [DrXama_multiplayerLocal_lista_de_desenvolvimento](https://github.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/wiki/DrXama_multiplayerLocal_lista_de_desenvolvimento)
