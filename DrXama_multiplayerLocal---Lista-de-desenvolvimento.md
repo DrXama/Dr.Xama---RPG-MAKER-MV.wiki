@@ -1,0 +1,13 @@
+# Essa é a lista de tarefas de desenvolvimento do plugin
+- O segundo jogador vai poder ativar eventos
+- O segundo jogador vai ficar preso a um limite de tela, igual o GTA SAN Andreas(Modo Multiplayer Local)
+- Antes de uma transferência de mapa é perguntado ao segundo ou primeiro jogador se ele aceita essa transferência
+- Segurando a tecla CTRL + Clique Esquerdo o segundo jogador executa o movimento do mouse
+- Uma tela de seleção do segundo jogador, os atores a serem escolhidos são os membros do grupo do primeiro jogador
+- O segundo/primeiro jogador vai poder, dirigir/pilotar sozinho sem precisar do segundo/primeiro jogador está presente no veiculo
+- Durante a batalha as ações do ator do grupo que o segundo jogador controla, serão definidas pelo segundo jogador
+- Bônus de XP, HP, MP, TP e etc... por jogar em dupla
+- Duplicar os veículos para ambos os jogadores poderem dirigir/pilotar juntos
+- Modo escalada, os dois jogadores podem executar o famoso "pezinho" para subir em pequenas paredes
+- Modo fusão antes da batalha, ambos os jogadores unem forças para derrotar um "CHEFÃO"
+- Compatibilidade com joystick, ambos os jogadores podem usar o controle para jogar
