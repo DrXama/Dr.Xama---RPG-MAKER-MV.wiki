@@ -9,7 +9,7 @@
 **O sistema pode pular direto para o mapa depois de fazer a atualização.**
 ### 2. Arquivo de atualizações
 **O sistema utiliza um arquivo JSON para verificar atualizações a estrutura do arquivo deve ser essa:**
-[updateManager JSON](https://raw.githubusercontent.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/master/updateManager.json)``
+[updateManager JSON](https://raw.githubusercontent.com/GS-GAME-WORDS/Dr.Xama---RPG-MAKER-MV/master/DrXama_updateManager/updateManager.json)``
 
 **O sistema faz o download do arquivo e converte ele em JSON, dessa forma você deve especificar o link do arquivo nos parâmetros**
 # Versão da atualização
