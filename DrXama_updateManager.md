@@ -1,7 +1,5 @@
 # TUTORIAL
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=cifH7ewQ_So
-" target="_blank"><img src="http://img.youtube.com/vi/cifH7ewQ_So/3.jpg" 
-alt="IMAGE ALT TEXT HERE" width="150" height="100" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=cifH7ewQ_So" target="_blank"><img src="http://img.youtube.com/vi/cifH7ewQ_So/3.jpg" alt="Dr.Xamã - Gerenciador de atualizações (Como usar)" width="150" height="100" border="10"/></a>
 
 # Introdução
 **Tenha um gerenciamento de atualizações eficiente, agora você pode atualizar seu jogo quando quiser.**
