@@ -1,5 +1,5 @@
 # TUTORIAL
-https://youtu.be/cifH7ewQ_So
+[embed]https://youtu.be/cifH7ewQ_So[/embed]
 
 # Introdução
 **Tenha um gerenciamento de atualizações eficiente, agora você pode atualizar seu jogo quando quiser.**
