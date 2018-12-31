@@ -1,6 +1,35 @@
 # Integração do Game Jolt
 _Esse plugin permite a integração do Game Jolt ao seu projeto, fornecendo suporte completo da API do Game Jolt aos desenvolvedores._
 
+# Instalação
+> Tenha a API do seu jogo no Game Jolt antes de iniciar.<br/>
+
+### Parte 1
+_Primeiro vamos pegar o Game ID e o Private Key._<br/>
+1. Clique na sua foto, e depois clique no menu **Game Library**.<br/>
+2. Escolha o seu jogo.<br/>
+3. Clique na engrenagem(Manage Game).<br/>
+4. Clique em **Game API**.<br/>
+5. Clique em **API Settings**.<br/>
+![](https://i.imgur.com/A3asVSF.png)<br/>
+![](https://i.imgur.com/Yi2Hkwj.png)<br/>
+![](https://i.imgur.com/4UHvz1A.png)<br/>
+![](https://i.imgur.com/2W3BzGT.png)<br/>
+![](https://i.imgur.com/L2lfj2i.png)<br/>
+![](https://i.imgur.com/0f3shuD.png)<br/>
+![](https://i.imgur.com/Ijjdn6D.png)<br/>
+![](https://i.imgur.com/h3TxGz2.png)<br/>
+
+### Parte 2
+_Agora que já estamos com os valores prontos vamos para o RPG MAKER MV_.<br/>
+> A instalação do plugin no **MAKER** é padrão.<br/>
+
+![](https://i.imgur.com/4eizilP.png)<br/>
+![](https://i.imgur.com/ebb7r1U.png)<br/>
+
+### Parte 3
+_Está tudo pronto, agora é só trocar os valores dos parâmetros para os valores que buscamos no **Game Jolt** na **Parte 1**._
+
 # Observações
 > Ao sair do jogo todas as sessões dos usuários serão finalizadas.<br/>
 
