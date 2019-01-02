@@ -33,6 +33,8 @@ _Está tudo pronto, agora é só trocar os valores dos parâmetros para os valor
 # Observações
 > Ao sair do jogo todas as sessões dos usuários serão finalizadas.<br/>
 
+> Todos os comandos relacionados aos usuários, deverão ser feitos apos o login dos usuários. Espere a conclusão do login para iniciar um comandos relacionado a algum usuário.<br/>
+
 > O sistema efetua um **Ping** na sessão do usuário a cada **3600**(milissegundo), para informar que o mesmo se encontra ativo. Por padrão o **Game Jolt** finaliza a sessão do usuário, apos 30 segundos de ausência.<br/>
 
 > Suporte a múltiplos usuários ao mesmo tempo.
@@ -45,19 +47,115 @@ _Private Key_: Chave de acesso ao seu jogo.<br/>
 _GameJoltAddUser_: Adiciona um novo usuário do Game Jolt ao seu jogo.<br/>
 _GameJoltLoginUser_: Inicia a sessão do usuário no jogo.<br/>
 _GameJoltLogoutUser_: Finaliza a sessão do usuário no jogo.<br/>
+_GameJoltScoresAddPoints_: Adiciona o score do usuário a uma tabela do **Scoreboards**.<br/>
+_GameJoltScoresAddGuestPoints_: Adiciona o score do convidado a uma tabela do **Scoreboards**.<br/>
+_GameJoltTrophiesAddUser_: Adiciona um troféu para o usuário.<br/>
+_GameJoltTrophiesRemoveUser_: Remove o troféu do usuário.<br/>
 
 ### Exemplos
 `GameJoltAddUser Username Game Token`<br/>
 `GameJoltLoginUser Username`<br/>
 `GameJoltLogoutUser Username`<br/>
+`GameJoltScoresAddPoints Username TableID Score ScoreLimit`<br/>
+`GameJoltScoresAddGuestPoints Guestname TableID Score ScoreLimit`<br/>
+`GameJoltTrophiesAddUser Username TrophyID`<br/>
+`GameJoltTrophiesRemoveUser Username TrophyID`<br/>
 
 # Comandos de script
-_$gameTemp.gamejoltScoresUserTable_: Retorna o score do jogador em determinada tabela do **Scoreboards**.
+_$gameTemp.gameJoltAddUser_: Adiciona um novo usuário do Game Jolt ao seu jogo.<br/>
+_$gameTemp.gameJoltLoginUser_: Inicia a sessão do usuário no jogo.<br/>
+_$gameTemp.gameJoltLogoutUser_: Finaliza a sessão do usuário no jogo.<br/>
+_$gameTemp.gamejoltScoresUserTable_: Retorna o score do jogador em determinada tabela do **Scoreboards**.<br/>
+_$gameTemp.gamejoltScoresTables_: Retorna todas as tabelas do **Scoreboards**.<br/>
+_$gameTemp.gamejoltScoresAddPoint_: Adiciona o score do usuário a uma tabela do **Scoreboards**.<br/>
+_$gameTemp.gamejoltScoresAddGuestPoints_: Adiciona o score do convidado a uma tabela do **Scoreboards**.<br/>
+_$gameTemp.gamejoltScoresGetRankTables_: Retorna a classificação de uma pontuação específica em uma tabela do **Scoreboards**.<br/>
+_$gameTemp.gamejoltTrophiesUser_: Retorna todos os troféus disponíveis para o usuário.<br/>
+_$gameTemp.gamejoltTrophiesAddUser_: Adiciona um troféu para o usuário.<br/>
+_$gameTemp.gamejoltTrophiesRemoveUser_: Remove o troféu do usuário.<br/>
 
 ### Exemplos
+`$gameTemp.gameJoltAddUser(username, userToken);`<br/>
+`$gameTemp.gameJoltAddUser('DrXama', '4a934x5p');`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- userToken(**String**): Game Token do usuário no Game Jolt.<br/>
+> A função irá retornar true se o registro do **usuário** for um sucesso, e irá retornar **false** se o registro não for bem sucedido.<br/>
+
+`$gameTemp.gameJoltLoginUser(username, callback);`<br/>
+`$gameTemp.gameJoltLoginUser('DrXama', response => { return console.log(response); });`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se o login do **usuário** for um sucesso, e irá retornar **false** se o login não for bem sucedido.<br/>
+
+`$gameTemp.gameJoltLogoutUser(username, callback);`<br/>
+`$gameTemp.gameJoltLogoutUser('DrXama', response => { return console.log(response); });`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se o logout do **usuário** for um sucesso, e irá retornar **false** se o logout não for bem sucedido.<br/>
+
 `$gameTemp.gamejoltScoresUserTable(username, tableID, callback);`<br/>
 `$gameTemp.gamejoltScoresUserTable('DrXama', '389349', score => { console.log('Score: ' + score); });`<br/>
 - username(**String**): Nome do usuário no Game Jolt.<br/>
 - tableID(**String**): ID da tabela no **Scoreboards**.<br/>
-- callback(**Function**): Função a ser retornada.<br/>
-> O usuário deve está logado para efetuar uma busca pelo score do mesmo.
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> O usuário deve está logado para efetuar uma busca pelo score do mesmo.<br/>
+
+`$gameTemp.gamejoltScoresTables(callback);`<br/>
+`$gameTemp.gamejoltScoresTables(response => { return console.log(response); });`<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função retorna uma lista(**Array**) com todas as tabelas do **Scoreboards**.<br/>
+
+`$gameTemp.gamejoltScoresAddPoint(username, tableID, score, sort, callback);`<br/>
+`$gameTemp.gamejoltScoresAddPoint('DrXama', '379357', 100, 45, response => { return console.log(response); });`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- tableID(**String**): ID da tabela do **Scoreboards**.<br/>
+- score(**Number**): Score a ser adicionado.<br/>
+- sort(**Number**): Valor máximo da tabela ou do score.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se a adição da pontuação do **usuário** for um sucesso, e irá retornar **false** se a adição da pontuação do **usuário** não for bem sucedida.<br/>
+
+> O valor de **sort** é usado para definir um limite para o valor de **score**, ou seja, se você definir que **score** é 100 e **sort** é **45**, o valor a ser registrado na tabela será **45**.<br/>
+
+`$gameTemp.gamejoltScoresAddGuestPoints(guestname, tableID, score, sort, callback);`<br/>
+`$gameTemp.gamejoltScoresAddGuestPoints('convidado001', '379357', 100, 45, response => { return console.log(response); });`<br/>
+- guestname(**String**): Nome do convidado.<br/>
+- tableID(**String**): ID da tabela do **Scoreboards**.<br/>
+- score(**Number**): Score a ser adicionado.<br/>
+- sort(**Number**): Valor máximo da tabela ou do score.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se a adição da pontuação do **usuário** for um sucesso, e irá retornar **false** se a adição da pontuação do **usuário** não for bem sucedida.<br/>
+
+> O valor de **sort** é usado para definir um limite para o valor de **score**, ou seja, se você definir que **score** é 100 e **sort** é **45**, o valor a ser registrado na tabela será **45**.<br/>
+
+`$gameTemp.gamejoltScoresGetRankTables(tableID, sort, callback);`<br/>
+`$gameTemp.gamejoltScoresGetRankTables('379357', 100, response => { return console.log(response); });`<br/>
+- tableID(**String**): ID da tabela do **Scoreboards**.<br/>
+- sort(**Number**): Valor máximo da tabela ou do score.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar a classificação da pontuação na tabela do **Scoreboards**.<br/>
+
+`$gameTemp.gamejoltTrophiesUser(username, trophyId, achieved, callback);`<br/>
+`$gameTemp.gamejoltTrophiesUser(username, trophyId, achieved, callback);`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- trophyId(**String**): ID do troféu no Game Jolt.<br/>
+- achieved(**Boolean**): Se o troféu foi conquistado pelo usuário.
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar uma lista(**Array**) com todos os troféus do usuário.<br/>
+
+> Em **achieved** defina **true** para retornar apenas os troféus conquistados pelo usuário. Defina **false** para retornar apenas os troféus que o usuário não conseguiu. Deixe em branco para recuperar todos os troféus.<br/>
+
+> Em **trophyId** Se você quiser coletar apenas um troféu, passe a ID do troféu. Se você fizer isso, apenas esse troféu será retornado na resposta. Definir um valor para **trophyId** irá ignorar o valor de **achieved**.<br/>
+
+`$gameTemp.gamejoltTrophiesAddUser(username, trophyId, callback);`<br/>
+`$gameTemp.gamejoltTrophiesAddUser('DrXama', '101982', response => { return console.log(response); });`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- trophyId(**String**): ID do troféu no Game Jolt.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se a adição do troféu do **usuário** for um sucesso, e irá retornar **false** se a adição do troféu do **usuario** não for bem sucedida.<br/>
+
+`$gameTemp.gamejoltTrophiesRemoveUser(username, trophyId, callback);`<br/>
+`$gameTemp.gamejoltTrophiesRemoveUser('DrXama', '101982', response => { return console.log(response); });`<br/>
+- username(**String**): Nome do usuário no Game Jolt.<br/>
+- trophyId(**String**): ID do troféu no Game Jolt.<br/>
+- callback(**Function**): Função a ser retornada com a resposta.<br/>
+> A função irá retornar true se a remoção do troféu do **usuário** for um sucesso, e irá retornar **false** se a remoção do troféu do **usuario** não for bem sucedida.<br/>
