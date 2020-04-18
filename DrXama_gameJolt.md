@@ -91,7 +91,7 @@ _$gameTemp.gamejoltTrophiesUser_: Retorna todos os troféus disponíveis para o 
 _$gameTemp.gamejoltTrophiesAddUser_: Adiciona um troféu para o usuário.<br/>
 _$gameTemp.gamejoltTrophiesRemoveUser_: Remove o troféu do usuário.<br/>
 _$gameTemp.gameJoltOpenWindowLogin_: Exibe a janela de login.
-_$gameTemp.gameJoltOpenWindowLogout: Exibe a janela de logout.
+_$gameTemp.gameJoltOpenWindowLogout_: Exibe a janela de logout.
 
 ### Exemplos
 `$gameTemp.gameJoltAddUser(username, userToken);`<br/>
