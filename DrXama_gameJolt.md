@@ -28,6 +28,14 @@ _Agora que já estamos com os valores prontos vamos para o RPG MAKER MV_.<br/>
 ![](https://i.imgur.com/ebb7r1U.png)<br/>
 
 ### Parte 3
+_Coloque os arquivos **.html** dentro da pasta **gamejolt** que deve ficar localizada dentro da pasta do raiz do projeto._.<br/>
+
+![](https://i.imgur.com/OKcQyBe.png)<br/>
+![](https://i.imgur.com/1HJuNsW.png)<br/>
+![](https://i.imgur.com/fZY3ANH.png)<br/>
+
+
+### Parte 4
 _Está tudo pronto, agora é só trocar os valores dos parâmetros para os valores que buscamos no **Game Jolt** na **Parte 1**._
 
 # Observações
@@ -42,6 +50,13 @@ _Está tudo pronto, agora é só trocar os valores dos parâmetros para os valor
 # Parâmetros
 _Game ID_: ID do seu jogo.<br/>
 _Private Key_: Chave de acesso ao seu jogo.<br/>
+_Text Connected_: Texto apresentado quando o usuário é conectado.<br/>
+_Text Disconnected_: Texto apresentado quando o usuário é desconectado.<br/>
+_Text AddPonts_: Texto apresentado quando o usuário marca uma pontuação.<br/>
+_Text AddTrophies_: Texto apresentado quando o usuário recebe um troféu.<br/>
+_Text RemoveTrophies_: Texto apresentado quando o usuário perde um troféu.<br/>
+_Text Login Page_: Textos apresentados na tela de login.<br/>
+_Text Logout Page_: Textos apresentados na tela de logout.<br/>
 
 # Comandos de plugin
 _GameJoltAddUser_: Adiciona um novo usuário do Game Jolt ao seu jogo.<br/>
@@ -51,6 +66,8 @@ _GameJoltScoresAddPoints_: Adiciona o score do usuário a uma tabela do **Scoreb
 _GameJoltScoresAddGuestPoints_: Adiciona o score do convidado a uma tabela do **Scoreboards**.<br/>
 _GameJoltTrophiesAddUser_: Adiciona um troféu para o usuário.<br/>
 _GameJoltTrophiesRemoveUser_: Remove o troféu do usuário.<br/>
+_GameJoltOpenWindowLogin_ : Exibe a janela de login.<br/>
+_GameJoltOpenWindowLogout_: Exibe a janela de logout<br/>
 
 ### Exemplos
 `GameJoltAddUser Username Game Token`<br/>
@@ -73,6 +90,8 @@ _$gameTemp.gamejoltScoresGetRankTables_: Retorna a classificação de uma pontua
 _$gameTemp.gamejoltTrophiesUser_: Retorna todos os troféus disponíveis para o usuário.<br/>
 _$gameTemp.gamejoltTrophiesAddUser_: Adiciona um troféu para o usuário.<br/>
 _$gameTemp.gamejoltTrophiesRemoveUser_: Remove o troféu do usuário.<br/>
+_$gameTemp.gameJoltOpenWindowLogin_: Exibe a janela de login.
+_$gameTemp.gameJoltOpenWindowLogout: Exibe a janela de logout.
 
 ### Exemplos
 `$gameTemp.gameJoltAddUser(username, userToken);`<br/>
